@@ -1,14 +1,13 @@
-# Eoin Murphy — Personal Website
+# eoinmurphy.com
 
-Personal CV and portfolio site built with HTML and CSS, hosted on GitHub Pages.
+Web design site with three sample sites, hosted on GitHub Pages. Plain HTML, no build step.
 
-Live at: [eoinmurphy.com](https://eoinmurphy.com)
+- `index.html`: homepage. `img/`: screenshots of the samples used on it.
+- `samples/guesthouse`, `samples/bakery`, `samples/dentist`: invented businesses.
+- Fonts are under the SIL Open Font License (see `fonts/`). Photos are CC0 public domain.
 
-## Tech
-- HTML5 / CSS3 / Vanilla JS
-- Hosted on GitHub Pages
-- Custom domain via GoDaddy
+## Restoring the old CV site
 
-## Structure
-- `index.html` — main page
-- `style.css` — all styling
+It's saved in the `cv-site` branch and the `cv-site-2026-12-29` tag:
+
+    git rm -rq . && git checkout cv-site-2026-12-29 -- . && git commit -m "Restore CV site" && git push
